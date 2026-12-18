@@ -2,7 +2,7 @@
 
 **Inturio · Development revision 28 · 0.9.21 · Cyberpunk 2077 GOG 2.51**
 
-Private source snapshot for collaboration on [Cyberpunk VR Port](https://github.com/dariulone/cyberpunk-vr-port). This is the experimental branch developed beyond Mantis Overhaul 1.5.1. The reference port was 0.3.0. In-headset validation of R28 is pending.
+Open-source combat mod for [Cyberpunk VR Port](https://github.com/dariulone/cyberpunk-vr-port). This is the experimental branch developed beyond Mantis Overhaul 1.5.1. The reference port was 0.3.0. In-headset validation of R28 is pending.
 
 ## Where to start
 
@@ -58,4 +58,14 @@ The exported source tree passed 24 Lua suites and all seven native tests with lo
 
 ### Assets and attribution
 
-[tools](tools) contains the local generators. Some require intermediate game exports, NumPy, Pillow and WolvenKit CLI 10.0.0-beta.1. The knife generator checks the input archive hash. The archive inputs are intentionally external. See [third-party notices](THIRD_PARTY_NOTICES.md) for the upstream MIT notice. This snapshot adds no general license for the original mod code.
+[tools](tools) contains the local generators. Some require intermediate game exports, NumPy, Pillow and WolvenKit CLI 10.0.0-beta.1. The knife generator checks the input archive hash. The archive inputs are intentionally external.
+
+## Contributing
+
+Issues and pull requests are welcome. For gameplay changes, please include the game and VR port versions, the gesture you tested, and what you observed. If you have only run automated tests, mention which ones.
+
+## License
+
+Blade Protocol VR is available under the [MIT License](LICENSE). Copyright (c) 2026 Inturio.
+
+See [third-party notices](THIRD_PARTY_NOTICES.md) for the original Cyberpunk VR Port copyright and MIT license.
