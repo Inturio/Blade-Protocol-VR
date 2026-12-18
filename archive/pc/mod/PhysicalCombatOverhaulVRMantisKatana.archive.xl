@@ -1,0 +1,29 @@
+resource:
+  patch:
+    pco_vr\katana\edge_0.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\w_katana__grip1.ent
+    pco_vr\katana\edge_1.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\katana_lvl4\entities\w_katana__common__grip1_01.ent
+    pco_vr\katana\edge_2.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\katana_lvl3\entities\w_katana__common__grip1_02.ent
+    pco_vr\katana\edge_3.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\katana_lvl2\entities\w_katana__common__grip1_03.ent
+    pco_vr\katana\edge_4.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\katana_lvl1\entities\w_katana__common__grip1_04.ent
+        - base\weapons\melee\katana\katana_tw3_sigil\entities\w_katana__tw3_sigil__grip1_01.ent
+        - base\weapons\melee\katana\katana_witcher\entities\w_katana__common__grip1_witcher.ent
+        - ep1\weapons\melee\katana\katana_witcher_redplay\entities\w_katana__common__grip1_witcher_redplay.ent
+    pco_vr\katana\edge_5.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\weapons\melee\katana\katana_wakako\entities\w_katana__common__grip1_wakako.ent

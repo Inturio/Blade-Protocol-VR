@@ -1,0 +1,11 @@
+build/
+dist/
+__pycache__/
+*.pyc
+*.dll
+*.archive
+*.generated.hpp
+*.glb
+*.log
+*.sqlite*
+.env*

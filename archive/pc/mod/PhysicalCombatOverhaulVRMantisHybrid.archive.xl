@@ -1,0 +1,29 @@
+resource:
+  patch:
+    pco_vr\mantis\flip_camera.ent:
+      props: [components]
+      targets:
+        - base\characters\entities\player\player_ma_fpp.ent
+        - ep1\characters\entities\player\player_ma_fpp_ep1.ent
+        - base\characters\entities\player\player_wa_fpp.ent
+        - ep1\characters\entities\player\player_wa_fpp_ep1.ent
+    pco_vr\mantis\hybrid_blade_ma.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\characters\entities\player\player_ma_fpp.ent
+        - ep1\characters\entities\player\player_ma_fpp_ep1.ent
+    pco_vr\mantis\hybrid_arm_ma.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\characters\entities\player\player_ma_fpp.ent
+        - ep1\characters\entities\player\player_ma_fpp_ep1.ent
+    pco_vr\mantis\hybrid_blade_wa.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\characters\entities\player\player_wa_fpp.ent
+        - ep1\characters\entities\player\player_wa_fpp_ep1.ent
+    pco_vr\mantis\hybrid_arm_wa.ent:
+      props: [components, resolvedDependencies]
+      targets:
+        - base\characters\entities\player\player_wa_fpp.ent
+        - ep1\characters\entities\player\player_wa_fpp_ep1.ent
